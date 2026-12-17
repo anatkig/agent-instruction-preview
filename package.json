@@ -1,0 +1,20 @@
+{
+  "name": "agent-instruction-preview",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "instruction-preview": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test core.test.mjs"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "license": "UNLICENSED",
+  "description": "Preview repository instructions and compare Git revisions locally.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anatkig/agent-instruction-preview.git"
+  }
+}
